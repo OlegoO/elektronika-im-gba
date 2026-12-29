@@ -1,0 +1,8 @@
+/dist/
+*.gba
+*.sav
+*.zip
+/build/
+/tools/node_modules/
+__pycache__/
+/.vs

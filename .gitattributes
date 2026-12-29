@@ -1,0 +1,8 @@
+* text=auto
+*.sh text eol=lf
+*.s text eol=lf
+Makefile text eol=lf
+*.tzx binary
+*.png binary
+*.gif binary
+*.mp4 binary
